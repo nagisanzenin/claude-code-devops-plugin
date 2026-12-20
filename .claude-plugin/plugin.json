@@ -5,6 +5,6 @@
   "author": {
     "name": "nagisanzenin"
   },
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "keywords": ["devops", "terraform", "kubernetes", "ci-cd", "monitoring", "security", "multi-cloud", "production-grade", "docker", "github-actions"]
 }

@@ -38,4 +38,4 @@ The skill runs a 6-phase pipeline: Assessment → IaC → CI/CD → Containers �
 
 ## License
 
-MIT
+[MITNC-1.0](LICENSE)
